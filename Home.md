@@ -7,7 +7,7 @@ Under construction. For now, please see README.txt in fortran/ or python/.
 (i) Users prepare ensembles of the analyzed time-series data f(t)^i and the variable of interest u(t)^i in a prescribed format.
 (ii) Call the subroutine in Fortran (or the function in Python). The projection of f(t)^i on u(t)^i is calculated as,
 
-    f(t) = omega*u(t) + s(t) + r(t)
-    s(t) = - \int_0^t memoryf(t)*u(t-v) dv
+    <img src="https://latex.codecogs.com/gif.latex?f(t)=\Omega&space;u(t)+s(t)+r(t)" />
+    <img src="https://latex.codecogs.com/gif.latex?s(t)=-\int_0^t&space;\Gamma(t)&space;u(t-v)dv" />
 
 where
