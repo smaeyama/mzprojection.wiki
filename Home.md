@@ -6,8 +6,10 @@ Under construction. For now, please see README.txt in fortran/ or python/.
 ***Brief explanation***  
 (i) Users prepare ensembles of the analyzed time-series data <img src="https://latex.codecogs.com/gif.latex?f(t)^i" /> and the variable of interest <img src="https://latex.codecogs.com/gif.latex?u(t)^i" /> in a prescribed format.  
 (ii) Call the subroutine in Fortran (or the function in Python). The projection of <img src="https://latex.codecogs.com/gif.latex?f(t)^i" /> on <img src="https://latex.codecogs.com/gif.latex?u(t)^i" /> is calculated as,  
+<img src="https://latex.codecogs.com/gif.latex?f(t)=\Omega&space;u(t)+s(t)+r(t)," />  
+<img src="https://latex.codecogs.com/gif.latex?s(t)=-\int_0^t&space;\Gamma(t)&space;u(t-v)dv." />  
+The Markov coefficient <img src="https://latex.codecogs.com/gif.latex?\Omega" />, the memory function <img src="https://latex.codecogs.com/gif.latex?\Gamma(t)" /> and the uncorrelated term <img src="https://latex.codecogs.com/gif.latex?u(t)" /> are obtained as outputs.
 
-<img src="https://latex.codecogs.com/gif.latex?f(t)=\Omega&space;u(t)+s(t)+r(t)" />  
-<img src="https://latex.codecogs.com/gif.latex?s(t)=-\int_0^t&space;\Gamma(t)&space;u(t-v)dv" />  
-
-where
+***NOTE***  
+One may fail to obtain a proper projection in cases like:  
+* 
