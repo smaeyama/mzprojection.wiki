@@ -13,5 +13,5 @@ The Markov coefficient <img src="https://latex.codecogs.com/gif.latex?\Omega" />
 ***NOTE***  
 One may fail to obtain a proper projection in cases like:  
 * Small *nperiod* - The time range of data is shorter than the memory time.
-* Small *nsample* - The number of ensembles is too small to take a statistical average.
-(One would typically find symptoms, e.g., that the memory function does not decay in time, or the correlation <img src="https://latex.codecogs.com/gif.latex?\langle&space;r(t)u\rangle" /> remains finite, etc.)
+* Small *nsample* - The number of ensembles is too small to take a statistical average.  
+(One would typically find symptoms, e.g., that the memory function does not decay in time, or the correlation <img src="https://latex.codecogs.com/gif.latex?\langle&space;r(t)u\rangle" /> remains finite, etc.)  
