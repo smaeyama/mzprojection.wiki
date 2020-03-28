@@ -1,7 +1,7 @@
 Welcome to the mzprojection wiki!
 
 ### How to use the source code ###
-Under construction. For now, please see README.txt in fortran/ or python/.  
+For now, please see README.txt in fortran/ or python/.  
 
 ***Brief explanation***  
 (i) Users prepare ensembles of the analyzed time-series data <img src="https://latex.codecogs.com/gif.latex?f(t)^i" alt="f(t)^i" /> and the variable of interest <img src="https://latex.codecogs.com/gif.latex?u(t)^i" alt="u(t)^i" /> in a prescribed format (*nperiod* points in time range, and *nsample* points in ensambles).  
